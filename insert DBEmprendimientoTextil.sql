@@ -107,33 +107,7 @@ values('Juan', 'Pérez', '1122334455', 'juan.perez@email.com', 1),
       ('Romina', 'Giménez', '1144558877', 'romina.gimenez@email.com', 1),
       ('Alejandro', 'Molina', '1166880022', 'alejandro.molina@email.com', 0);
 
--- Costos --
-insert into Costo_Impuestos (AlicuotaIva, Alicuotaiibb, PorcentajeComCobro, CostoFinancieroTotal, IdProducto)
-values (21.00, 3.00, 3.50, 0.00, 11), 
-       (21.00, 3.00, 3.50, 0.00, 12),
-       (21.00, 3.00, 3.50, 0.00, 13), 
-       (21.00, 3.00, 3.50, 0.00, 14),
-       (21.00, 3.00, 3.50, 0.00, 15), 
-       (21.00, 3.00, 3.50, 0.00, 16),
-       (21.00, 3.00, 3.50, 0.00, 17), 
-       (21.00, 3.00, 3.50, 0.00, 18),
-       (21.00, 3.00, 3.50, 0.00, 19), 
-       (21.00, 3.00, 3.50, 0.00, 21),
-       (21.00, 3.00, 3.50, 0.00, 22), 
-       (21.00, 3.00, 3.50, 0.00, 23),
-       (21.00, 3.00, 3.50, 0.00, 24), 
-       (21.00, 3.00, 3.50, 0.00, 25),
-       (21.00, 3.00, 3.50, 0.00, 26), 
-       (21.00, 3.00, 3.50, 0.00, 27),
-       (21.00, 3.00, 3.50, 0.00, 28),
-       (21.00, 3.00, 3.50, 0.00, 30), 
-       (21.00, 3.00, 3.50, 0.00, 31),
-       (21.00, 3.00, 3.50, 0.00, 32), 
-       (21.00, 3.00, 3.50, 0.00, 34),
-       (21.00, 3.00, 3.50, 0.00, 35), 
-       (21.00, 3.00, 3.50, 0.00, 37),
-       (21.00, 3.00, 3.50, 0.00, 38), 
-       (21.00, 3.00, 3.50, 0.00, 39);
+
 
 -- Promociones --
 insert into Promocion (TipoPromocion, MontoMinimo, MontoMaximo, ValorDescuento, Fechainicio, FechaFin, Activo)
@@ -143,14 +117,14 @@ values ('Descuento por Volumen', 10000.00, 30000.00, 15.00, '2026-11-01', '2026-
 
 -- Detalles de las Promociones --
 insert into DetallePromociones(IdPromocion, IdProducto)
-values(1, 30), (1, 31), (1, 35), (1, 37), 
+values(1, 20), (1, 21), (1, 22), (1, 24), 
 
-      (2, 11), (2, 12), (2, 13), (2, 14), (2, 15),
-      (2, 16), (2, 17), (2, 18), (2, 19), (2, 21),
-      (2, 22), (2, 23), (2, 24), (2, 25), (2, 26),
-      (2, 27), (2, 28),
+      (2, 1), (2, 2), (2, 3), (2, 4), (2, 5),
+      (2, 6), (2, 7), (2, 8), (2, 9), (2, 11),
+      (2, 12), (2, 13), (2, 14), (2, 15), (2, 16),
+      (2, 17), (2, 18),
 
-      (3, 32), (3, 34), (3, 35), (3, 38);
+      (3, 20), (3, 21), (3, 25), (3, 28), (3, 29);
 
 -- Ventas --
 insert into Venta (Fecha, TotalSinIva, TotalConIva, IdCliente, IdMedioDePago)
@@ -180,12 +154,12 @@ values ('2026-10-12 10:15:00', 867.77, 1050.00, 1, 1),
 
 --Detalles de las Ventas--
 insert into Detalle_Venta (IdVenta, IdProducto, Cantidad, PrecioUnitarioSinIva, IdDetallePromocion)
-values (1, 11, 1, 867.77, NULL),
-       (2, 12, 3, 867.77, 5),
+values (1, 1, 1, 867.77, NULL),
+       (2, 2, 3, 867.77, 1),
        (3, 35, 1, 9545.45, NULL),
-       (4, 14, 4, 867.77, 7),
+       (4, 14, 4, 867.77, 1),
        (5, 15, 2, 867.77, NULL),
-       (6, 18, 5, 867.77, 11),
+       (6, 18, 5, 867.77, ),
        (7, 30, 1, 11074.38, NULL),
        (8, 21, 3, 867.77, 13),
        (9, 37, 2, 9545.45, NULL),
@@ -276,3 +250,5 @@ insert into MovimientoStock (TipoMovimiento, Cantidad, FechaMovimiento, Descripc
 values ('Baja', -1, '2026-10-22 11:30:00', 'Falla de tela - manchado en control de calidad', 31, NULL),
        ('Baja', -1, '2026-10-28 15:45:00', 'Falla de tela - defecto de costura', 14, NULL),
        ('Devolucion', 1, '2026-11-04 10:15:00', 'Devolucion cliente - color equivocado (reingresa a stock)', 35, 3);
+
+       
