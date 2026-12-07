@@ -175,3 +175,13 @@ values (21.00, 3.00, 3.50, 0.00, 1), -- costos para las scrunchies
         (21.00, 3.00, 3.50, 0.00, 37), -- costos para los pads
         (21.00, 3.00, 3.50, 0.00, 38);
 
+use DBEmprendimientoTextil
+GO
+
+insert into Promocion (TipoPromocion, MontoMinimo, MontoMaximo, ValorDescuento, Fechainicio, FechaFin, Activo)
+values ('Promo Fin de año', 10000.00, 30000.00, 15.00, '2026-11-20', '2026-12-31', 1);
+
+insert into DetallePromociones(IdPromocion, IdProducto) -- Promo fin de año
+values(5, 20), (5, 21), (5, 22),
+      (5, 28), (5, 29), (5, 30),
+      (5, 31), (5, 37), (5, 38);
