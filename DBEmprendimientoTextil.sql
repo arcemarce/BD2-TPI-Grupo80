@@ -123,7 +123,7 @@ create table Detalle_Venta(
 
 create table MovimientoStock(
     IdMovimiento int PRIMARY KEY identity (1, 1),
-    TipoMovimimiento varchar (50) not null, 
+    TipoMovimiento varchar (50) not null, 
     Cantidad int not null check(Cantidad <> 0),
     FechaMovimiento datetime not null default GETDATE(),
     DescripcionMotivo varchar(150) not null,
