@@ -5,6 +5,9 @@ insert into Categoria(Descripcion)
 values ('Cuidado del cabello'),
        ('Accesorios');
 
+insert into Categoria(Descripcion)
+values('Cuidado de la piel');
+
 -- Producto Scrunchie --
 insert into Producto(Sku, NombreProducto, Descripcion, Activo, IdCategoria)
 values('SCRULIRANE', 'Scrunchie', 'Scrunchie de raso lisa negra', 1, 1),
@@ -41,6 +44,24 @@ values('NEGRMENE', 'Neceser Grande', 'Neceser grande metalizado negro', 1, 2),
       ('NECHMELI', 'Neceser Chico', 'Neceser chico metalizado lila', 1, 2),
       ('NECHMEVA', 'Neceser Chico', 'Neceser chico metalizado verde agua', 1, 2);
 
+-- Producto Turbante
+insert into Producto(Sku, NombreProducto, Descripcion, Activo, IdCategoria)
+values('TURTOAMIRS','Turbante', 'Turbante de toalla microfibra rosa', 1, 1),
+      ('TURTOAMIBL','Turbante', 'Turbante de toalla microfibra blanco', 1, 1),
+      ('TURTOAMILI','Turbante', 'Turbante de toalla microfibra lila', 0, 1);
+
+-- Producto Vincha 
+insert into Producto(Sku, NombreProducto, Descripcion, Activo, IdCategoria)
+values('VINTOAMIRS','Vincha', 'Vincha de toalla microfibra para cosmetologia rosa', 1, 3),
+      ('VINTOAMIBL','Vincha', 'Vincha de toalla microfibra para cosmetologia blanca', 1, 3),
+      ('VINTOAMILI','Vincha', 'Vincha de toalla microfibra para cosmetologia lila', 1, 3);
+
+-- Producto Pad
+insert into Producto(Sku, NombreProducto, Descripcion, Activo, IdCategoria)
+values('PADTOAMIRS','Pad', 'Pad desmaquillante de toalla microfibra para cosmetologia rosa', 0, 3),
+      ('PADTOAMIBL','Pad', 'Pad desmaquillante de toalla microfibra para cosmetologia blanca', 1, 3),
+      ('PADTOAMILI','Pad', 'Pad desmaquillante de toalla microfibra para cosmetologia lila', 1, 3);
+      
 -- Precios --
 insert into PrecioProducto(PrecioCostoSinIva, PrecioCostoConIva, PrecioVentaSinIva, PrecioVentaConIva, FechaDesde, FechaHasta, IdProducto)
 values(619.84, 750.01, 867.77, 1050.00, '2026-11-08', NULL, 11),

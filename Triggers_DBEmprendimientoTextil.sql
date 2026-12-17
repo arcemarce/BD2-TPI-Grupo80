@@ -7,11 +7,10 @@ CREATE TRIGGER tr_RegistrarSalidaStock_Venta ON Detalle_Venta
 AFTER INSERT
 AS
 BEGIN
-    -- Insertamos un movimiento de stock de tipo 'Venta' por cada ítem vendido
+
     INSERT INTO MovimientoStock (TipoMovimiento, Cantidad, FechaMovimiento, DescripcionMotivo, IdProducto, IdVenta)
     SELECT 
-        'Venta', -- Guardamos la cantidad en negativo para representar una salida
-        -i.Cantidad, GETDATE(), 'Venta registrada automáticamente por sistema', i.IdProducto, i.IdVenta
+        'Venta', -i.Cantidad, GETDATE(), 'Venta registrada automáticamente por sistema', i.IdProducto, i.IdVenta
     FROM inserted i;
 END;
 GO
